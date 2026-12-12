@@ -1,5 +1,7 @@
 # صلة CRM
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-087F69?style=for-the-badge)](https://abeer-elsayied-projects.bracedzebu8.chatgpt.site/sila-crm/)
+
 واجهة عربية لإدارة العملاء والصفقات. فيها لوحة متابعة للمبيعات، وبحث، وإضافة وتعديل وحذف للسجلات.
 
 ## التشغيل المحلي
